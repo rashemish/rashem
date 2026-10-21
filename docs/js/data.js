@@ -19,7 +19,7 @@ const demoInfo = [["Role", "lorem ipsum dolor sit amet"], ["Timeline", "lorem ip
 
 const SITE = {
   name: "Rashe M.", fullName: "Rashe Mishra", year: 2026,
-  tagline: "Digital Designer + Developer. Digital Media, Arts, & Technology + and Data Visualization @ Penn State",
+  tagline: "Digital Designer + Developer. Digital Media, Arts, & Technology + Data Visualization @ Penn State",
   email: "rashemishrarm@gmail.com",
   avatar: "assets/avatar.png",
 
@@ -44,9 +44,9 @@ const SITE = {
   /* [title, subtitle, right-hand text] — used on About + Recruiter pages */
     tables: {
         aboutExperience: [
-            ["Valley Magazine (Penn State)", "Graphic Designer", "Sept 2026 - Dec 2026"],
-            ["South Asian Student Organization (Penn State)", "Digital Content Director", "Sept 2025 - May 2026"],
-            ["The Rider News (Rider University)", "Graphic Designer", "Sept 2022 - May 2024"]
+            ["Valley Magazine (Penn State)", "Graphic Designer", "Sept - Dec 2026"],
+            ["South Asian Student Organization (Penn State)", "Digital Content Director", "Sept - May 2026"],
+            ["The Rider News (Rider University)", "Graphic Designer", "Sept - May 2024"]
         ],
         aboutEducation: [
             ["Penn State", "Digital Media, Arts, & Technology", "2022 - 2026"]
@@ -60,9 +60,9 @@ const SITE = {
 
   /* One entry = one card on Work, one row on Recruiter, one project page (project.html?p=slug) */
   projects: [
-    { slug: "project-one", title: "OHAI CASE STUDY", sub: "lorem ipsum dolor", meta: "lorem ipsum dolor", thumb: "assets/project-1.jpg", info: demoInfo, sections: demoSections },
-    { slug: "project-two", title: "LAKE ERIE BALLET WEBSITE REDESIGN", sub: "lorem ipsum dolor", meta: "lorem ipsum dolor", thumb: "assets/project-2.jpg", info: demoInfo, sections: demoSections },
-    { slug: "project-three", title: "FASHION B2B SAAS", sub: "lorem ipsum dolor", meta: "lorem ipsum dolor", thumb: "assets/project-3.jpg", info: demoInfo, sections: demoSections },
-    { slug: "project-four", title: "SPOTIFY: EARLY RISERS", sub: "lorem ipsum dolor", meta: "lorem ipsum dolor", thumb: "assets/project-4.jpg", info: demoInfo, sections: demoSections }
+    { slug: "project-one", title: "OHAI CASE STUDY", sub: "UX RESEARCH | UI INTERACTION", meta: "PROFESSIONAL PROJECT", thumb: "assets/project-1.jpg", info: demoInfo, sections: demoSections },
+    { slug: "project-two", title: "LAKE ERIE BALLET WEBSITE REDESIGN", sub: "WEB DESIGN | UI INTERACTION", meta: "PROFESSIONAL PROJECT", thumb: "assets/project-2.jpg", info: demoInfo, sections: demoSections },
+    { slug: "project-three", title: "FASHION B2B SAAS", sub: "UX RESEARCH | UI INTERACTION", meta: "CASE STUDY", thumb: "assets/project-3.jpg", info: demoInfo, sections: demoSections },
+    { slug: "project-four", title: "SPOTIFY: EARLY RISERS", sub: "BRAND | DESIGN SYSTEM", meta: "CASE STUDY", thumb: "assets/project-4.jpg", info: demoInfo, sections: demoSections }
   ]
 };
