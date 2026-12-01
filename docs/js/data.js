@@ -52,9 +52,9 @@ const SITE = {
             ["Penn State", "Digital Media, Arts, & Technology", "2022 - 2026"]
         ],
         recruiterExperience: [
-            ["Lake Erie Ballet Company", "Web Developer", "Jan 2026 - May 2026"],
-            ["Ohai.ai", "Product Designer", "Jun 2025 - August 2025"],
-            ["JRH Foundation", "Graphic Designer + Social Media Marketing", "Jan 2023 - May 2023"]
+            ["Lake Erie Ballet Company", "Web Developer", "Jan - May 2026"],
+            ["Ohai.ai", "Product Designer", "Jun - August 2025"],
+            ["JRH Foundation", "Graphic Designer + Social Media Marketing", "Jan - May 2023"]
         ]
     },
 

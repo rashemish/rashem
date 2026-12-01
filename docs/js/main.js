@@ -77,3 +77,10 @@ if (page === "project") {
     $$("main section").forEach(s => io.observe(s));
     nums[0]?.classList.add("on");
 }
+
+$$("img[data-gif]").forEach(im => {
+    const still = im.src;
+    new Image().src = im.dataset.gif;
+    im.parentElement.addEventListener("mouseenter", () => im.src = im.dataset.gif);
+    im.parentElement.addEventListener("mouseleave", () => im.src = still);
+});
