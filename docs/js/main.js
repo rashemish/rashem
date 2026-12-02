@@ -71,11 +71,22 @@ if (page === "project") {
         p.sections.map((s, i) => `<section id="s${i + 1}">${s.label ? `<small class="label">${s.label}</small>` : ""}<h2>${s.heading}</h2>${s.content.map(block).join("")}</section>`).join("");
 
     // Numbered rail on the left; the number for the section in view lights up
-    document.body.insertAdjacentHTML("afterbegin", `<nav class="rail">${p.sections.map((_, i) => `<a href="#s${i + 1}">${i + 1}</a>`).join("")}</nav>`);
+    // Rail only lists labeled sections, numbered from the label ("01 - Context" -> 01)
+    const railItems = p.sections
+        .map((s, i) => ({ s, id: "s" + (i + 1) }))
+        .filter(({ s }) => s.label);
+
+    document.body.insertAdjacentHTML("afterbegin",
+        `<nav class="rail">${railItems.map(({ id }, n) =>
+            `<a href="#${id}">${n + 1}</a>`).join("")}</nav>`);
+
     const nums = $$(".rail a");
-    const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && nums.forEach(a => a.classList.toggle("on", a.hash === "#" + e.target.id))), { rootMargin: "-35% 0px -60% 0px" });
+    const io = new IntersectionObserver(es => es.forEach(e => {
+        if (!e.isIntersecting) return;
+        const inRail = railItems.some(r => r.id === e.target.id);
+        nums.forEach(a => a.classList.toggle("on", inRail && a.hash === "#" + e.target.id));
+    }), { rootMargin: "-35% 0px -60% 0px" });
     $$("main section").forEach(s => io.observe(s));
-    nums[0]?.classList.add("on");
 }
 
 $$("img[data-gif]").forEach(im => {
